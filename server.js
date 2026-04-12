@@ -17,7 +17,7 @@ app.use(express.json());
 app.use("/api/reports", require("./routes/reports"));
 app.use("/api/help", require("./routes/helpRequests"));
 app.use("/api/messages", require("./routes/messages"));
-app.use("/api/chat", require("./routes/chat"));
+
 
 // Test route
 app.get("/", (req, res) => {
